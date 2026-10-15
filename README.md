@@ -43,11 +43,15 @@ The released extension may only talk to `https://ege.exeve.global` (its manifest
 
 ## Installation
 
+**From the Chrome Web Store (recommended):** https://chromewebstore.google.com/detail/upwork-growth-assistant/eecjcaaficfemcikeflejbcmbooekmkb. Click **Add to Chrome**; updates are automatic. Job scoring works immediately. To unlock tracking, open **Settings → Exeve Connection** and enter the access key from your account admin.
+
+**For developers (load from source):**
 1. Clone or download the repository.
 2. Open Chrome → `chrome://extensions/` → enable **Developer Mode**.
 3. Click **Load unpacked** and select the project folder.
 4. Click the extension icon to open the side panel.
-5. Job scoring works immediately. To unlock tracking, open **Settings → Exeve Connection** and enter the access key from your account admin.
+
+A copy loaded from source and the store version are separate installs (different extension IDs, separate storage), so remove one before connecting the other.
 
 ---
 
