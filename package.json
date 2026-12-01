@@ -9,6 +9,6 @@
     "package": "node scripts/package.mjs"
   },
   "devDependencies": {
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   }
 }
